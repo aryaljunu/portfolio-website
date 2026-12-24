@@ -114,7 +114,7 @@ header {
 
     text-align: center;
 
-    padding: 100px 20px 50px;
+    padding: 110px 20px 60px;
 
     background: linear-gradient(
         135deg,
@@ -126,6 +126,32 @@ header {
 
 .hero-content {
     max-width: 750px;
+    width: 100%;
+}
+
+/* Profile Photo */
+
+.profile-photo {
+    width: 180px;
+    height: 180px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 50%;
+
+    border: 5px solid #ffffff;
+    outline: 3px solid #e8a8bf;
+
+    box-shadow: 0 5px 20px rgba(184, 79, 120, 0.20);
+
+    margin-bottom: 25px;
+
+    transition: 0.3s;
+}
+
+.profile-photo:hover {
+    transform: scale(1.05);
 }
 
 .intro {
@@ -423,8 +449,17 @@ footer {
         display: block;
     }
 
+    .hero {
+        padding-top: 110px;
+    }
+
     .hero h1 {
         font-size: 3rem;
+    }
+
+    .profile-photo {
+        width: 150px;
+        height: 150px;
     }
 
     .skills-grid,
